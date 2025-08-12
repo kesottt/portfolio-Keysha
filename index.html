@@ -1,54 +1,111 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>SMK Plus Pelita Nusantara</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header>
-    <h1>SMK Plus Pelita Nusantara</h1>
-    <p class="motto">Success By Character</p>
-    <nav>
-      <a href="#beranda">Beranda</a>
-      <a href="#jurusan">Jurusan</a>
-      <a href="#berita">Berita & Event</a>
-      <a href="#galeri">Galeri</a>
-      <a href="#kontak">Kontak</a>
-    </nav>
-  </header>
+/* Style umum */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fdfdfd;
+  color: #333;
+  scroll-behavior: smooth;
+}
 
-  <section id="jurusan">
-    <h2>Bidang Keahlian</h2>
-    <ul>
-      <li>Rekayasa Perangkat Lunak (RPL)</li>
-      <li>Teknik Komputer Jaringan (TKJ)</li>
-      <li>Multimedia (MM)</li>
-      <li>Perbankan Keuangan Mikro (PKM)</li>
-    </ul>
-  </section>
+h1, h2 {
+  text-align: center;
+}
 
-  <section id="berita">
-    <h2>Berita & Event Terbaru</h2>
-    <div class="card">Pekan IT — Ajang eksplorasi karya jurusan</div>
-    <div class="card">Preneur's Day — Memupuk jiwa entrepreneur</div>
-    <!-- Tambah konten sesuai kebutuhan -->
-  </section>
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 10px;
+}
 
-  <section id="galeri">
-    <h2>Galeri Foto</h2>
-    <div class="gallery">
-      <img src="https://via.placeholder.com/200" alt="Foto 1">
-      <img src="https://via.placeholder.com/200" alt="Foto 2">
-      <img src="https://via.placeholder.com/200" alt="Foto 3">
-    </div>
-  </section>
+/* Header */
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+}
 
-  <footer id="kontak">
-    <p>Alamat: Jl. Golf Ciriung, Cibinong, Bogor, Jawa Barat.</p>
-    <p>WA: +62 812-1086-8958</p>
-    <p>&copy; 2025 SMK Plus Pelita Nusantara. All Rights Reserved.</p>
-  </footer>
-</body>
-</html>
+header nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  color: #f39c12;
+}
+
+/* Hero */
+.hero {
+  background: url('https://via.placeholder.com/1600x500') no-repeat center center/cover;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero-text h2 {
+  font-size: 2rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #f39c12;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #d35400;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: #ecf0f1;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Galeri */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 300px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background: #34495e;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
